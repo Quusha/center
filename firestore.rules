@@ -1,12 +1,13 @@
 rules_version = '2';
 // Пускают ровно один аккаунт: владельца. Всё остальное запрещено.
-// OWNER_UID заменить на UID владельца с экрана «Доступ закрыт» (ТЗ, раздел 11, шаг 4).
+// UID владельца с экрана «Доступ закрыт» (ТЗ, раздел 11, шаг 4). UID не секрет: доступ даёт только вход в аккаунт.
+// Публиковать в консоли Firebase: Firestore Database → Rules.
 service cloud.firestore {
   match /databases/{database}/documents {
     match /users/{uid}/{document=**} {
       allow read, write: if request.auth != null
         && request.auth.uid == uid
-        && uid == 'OWNER_UID';
+        && uid == '07KUwNPSwGbGUdT6gXwb6ffkRg72';
     }
   }
 }
