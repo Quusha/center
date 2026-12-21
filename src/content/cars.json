@@ -1,0 +1,49 @@
+{
+  "checked": "2026-12-21",
+  "region": "салоны Семея",
+  "models": [
+    {
+      "id": "k5",
+      "name": "Kia K5",
+      "body": "Седан",
+      "source": "https://semei.newauto.kz/cars/kia/k5",
+      "trims": [
+        { "name": "Classic", "spec": "1,5 л, 170 сил", "price": 11990000 },
+        { "name": "Comfort", "spec": "1,5 л, 170 сил", "price": 12390000 },
+        { "name": "Luxe", "spec": "2,0 л", "price": 14490000 },
+        { "name": "FIFA World Cup 2026", "spec": "2,0 л", "price": 14790000 },
+        { "name": "Prestige", "spec": "2,0 л", "price": 15490000 },
+        { "name": "Premium", "spec": "2,0 л", "price": 15990000 }
+      ]
+    },
+    {
+      "id": "x70",
+      "name": "Jetour X70",
+      "body": "Кроссовер",
+      "source": "https://semei.newauto.kz/cars/jetour/720-x70",
+      "trims": [
+        { "name": "Prestige, 2025 год", "spec": "1,5 л, 156 сил", "price": 7890000 },
+        { "name": "Prestige, 2026 год", "spec": "1,5 л, 156 сил", "price": 7990000 },
+        { "name": "Premium, 2025 год", "spec": "1,5 л, 156 сил", "price": 8890000 },
+        { "name": "Premium, 2026 год", "spec": "1,5 л, 156 сил", "price": 8990000 }
+      ]
+    },
+    {
+      "id": "cs55",
+      "name": "Changan CS55 Plus",
+      "body": "Кроссовер",
+      "source": "https://semei.newauto.kz/cars/changan/cs55-plus",
+      "trims": [
+        { "name": "Comfort", "spec": "1,5 л, 181 сила", "price": 8590000 },
+        { "name": "Luxe", "spec": "1,5 л, 181 сила", "price": 9690000 },
+        { "name": "Tech", "spec": "1,5 л, 181 сила", "price": 10490000 }
+      ]
+    }
+  ],
+  "lgot": {
+    "checked": "2026-12-21",
+    "list": "https://china-cars.kz/articles/lgotnyy-avtokredit-pod-4-protsenta-v-kazahstane-usloviya-i-mashiny/",
+    "bank": "https://halykbank.kz/credit/lgotnoe-avtokreditovanie",
+    "note": "Все три модели есть в перечне льготной программы за октябрь 2026. Условия: до 10 млн ₸, машина до 15 млн ₸, до 7 лет, в Halyk взнос от 20%. По данным на декабрь 2026 лимит исчерпан, приём заявок приостановлен. Проверяйте сайты банков."
+  }
+}

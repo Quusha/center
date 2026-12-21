@@ -1,0 +1,3 @@
+#!/bin/sh
+# Не даёт закоммитить приватные файлы и секреты. Подключение: git config core.hooksPath .githooks
+node scripts/check-private.mjs --staged

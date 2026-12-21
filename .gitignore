@@ -1,0 +1,28 @@
+# Личные и секретные файлы: никогда не коммитить (ТЗ, раздел 0 и 3)
+reference-app.html
+*private*.json
+*.pdf
+.env*
+*service-account*.json
+.private-markers
+
+# Сборка и зависимости
+node_modules/
+dist/
+dev-dist/
+coverage/
+playwright-report/
+test-results/
+*.log
+firebase-debug.log*
+firestore-debug.log*
+ui-debug.log*
+.firebase/
+
+# Редакторы и система
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.claude/
