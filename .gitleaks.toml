@@ -1,0 +1,9 @@
+# Правила gitleaks по умолчанию плюс одно исключение.
+# Веб-ключ Firebase не секрет (ТЗ, раздел 3, пункт 4): доступ защищают правила Firestore
+# и ограничение ключа доменом. Разрешён только в этом файле.
+[extend]
+useDefault = true
+
+[allowlist]
+description = "Веб-конфигурация Firebase"
+paths = ['''^src/data/firebase-config\.ts$''']
